@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>FTD Educação - Site Demonstrativo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #002855; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 0 10px; color: white; text-decoration: none; }
+    .hero { background: #f3f3f3; padding: 40px; text-align: center; }
+    section { padding: 20px; }
+    footer { background: #222; color: white; text-align: center; padding: 10px; }
+    .grid { display: flex; gap: 20px; flex-wrap: wrap; }
+    .card { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>FTD Educação</h1>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#solucoes">Soluções</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Conectamos histórias. Construímos futuros.</h2>
+  <p>Transformando educação por mais de 120 anos no Brasil.</p>
+</div>
+
+<section id="sobre">
+  <h2>Sobre a FTD Educação</h2>
+  <p>
+    A FTD Educação é uma empresa brasileira referência em soluções educacionais,
+    que atua do material didático à tecnologia de aprendizagem. Com mais de um século
+    de atuação, desenvolve soluções para estudantes, famílias e escolas. :contentReference[oaicite:2]{index=2}
+  </p>
+</section>
+
+<section id="solucoes">
+  <h2>Nossas Soluções Educacionais</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Sistemas de Ensino</h3>
+      <p>Da educação infantil ao ensino médio, com materiais e ferramentas integradas. :contentReference[oaicite:3]{index=3}</p>
+    </div>
+    <div class="card">
+      <h3>Didáticos e Literatura</h3>
+      <p>Livros paradidáticos e literários que incentivam o desenvolvimento de leitura. :contentReference[oaicite:4]{index=4}</p>
+    </div>
+    <div class="card">
+      <h3>Soluções Digitais</h3>
+      <p>Plataformas de aprendizagem digital que facilitam o ensino e a avaliação. :contentReference[oaicite:5]{index=5}</p>
+    </div>
+    <div class="card">
+      <h3>Soluções Suplementares</h3>
+      <p>Projetos de educação socioemocional e financeira para formação integral. :contentReference[oaicite:6]{index=6}</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p>Central de relacionamento: <strong>0800 772 2300</strong> (Seg–Sex)</p>
+  <p>Email: <strong>central.relacionamento@ftd.com.br</strong></p>
+</section>
+
+<footer>
+  <p>© Site demonstrativo da FTD Educação.</p>
+  <p>Endereço fictício para demonstração.</p>
+</footer>
+
+</body>
+</html>
